@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #192e29; background: #f7f9f5; }
+.registration { min-height: 100vh; display: grid; grid-template-columns: minmax(260px, 2fr) 3fr; }
+.registration-intro { display: flex; flex-direction: column; justify-content: space-between; gap: 48px; padding: clamp(24px, 5vw, 72px); background: #193e34; color: #f8fbf6; }
+.registration-brand { color: inherit; font-size: 1.25rem; font-weight: 750; text-decoration: none; }
+.registration-intro h2 { max-width: 15ch; margin: 0 0 16px; font-size: clamp(1.6rem, 4vw, 3.7rem); line-height: 1.06; letter-spacing: -.035em; }
+.registration-caption { color: #c5eddb; font-size: .92rem; font-weight: 650; }
+.registration-content { display: grid; align-items: center; padding: clamp(24px, 6vw, 88px); }
+.registration-form-wrap { max-width: 460px; width: 100%; margin-inline: auto; }
+.registration h1 { margin: 0; font-size: clamp(1.75rem, 4vw, 2.6rem); line-height: 1.12; letter-spacing: -.025em; }
+.registration-form { display: grid; gap: 14px; margin: 24px 0; }
+.registration-form label { display: grid; gap: 5px; font-weight: 650; }
+.registration-form input { width: 100%; min-height: 46px; padding: 8px 12px; border: 1px solid #a5b6ab; border-radius: 8px; font: inherit; background: #fff; color: inherit; }
+.registration button { min-height: 46px; padding: 8px 14px; border: 1px solid transparent; border-radius: 8px; background: #185543; color: white; font: inherit; font-weight: 650; cursor: pointer; }
+.registration button:disabled { opacity: .65; cursor: wait; }
+.registration a:not(.registration-brand) { color: #175443; font-weight: 650; }
+.registration :focus-visible { outline: 3px solid #408c73; outline-offset: 3px; }
+.registration-hint { margin: -11px 0 2px; color: #52645b; font-size: .9rem; }
+.registration-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 24px 0; }
+.registration-error { color: #9a2930; }
+@media (max-width: 680px) {
+  .registration { grid-template-columns: 1fr; }
+  .registration-intro { gap: 18px; }
+  .registration-intro h2 { max-width: 25ch; }
+}.registration.single-column, .registration:has(#profile-title) { grid-template-columns: 1fr; }
